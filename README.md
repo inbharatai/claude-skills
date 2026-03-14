@@ -576,6 +576,44 @@ Skills are provided for educational and production use. Some skill implementatio
 
 ---
 
+---
+
+<br/>
+
+## 🤖 Built with Claude Code
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Claude_Code-1a1a1a?style=for-the-badge&logo=anthropic&logoColor=CC785C" height="40"/>
+
+<br/><br/>
+
+> This entire repository — all 183 skills, the spec, the template, and this README — was designed and generated using **[Claude Code](https://claude.ai/claude-code)**, Anthropic's official AI-powered CLI for software engineering.
+>
+> *Zero manual file editing. Pure AI-driven creation.*
+
+<br/>
+
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)](https://claude.ai/claude-code)
+[![Powered by Anthropic](https://img.shields.io/badge/Powered%20by-Anthropic-CC785C?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com)
+[![Model](https://img.shields.io/badge/Model-Claude%20Sonnet%204.6-7B5EA7?style=for-the-badge&logo=anthropic&logoColor=white)](https://anthropic.com)
+
+</div>
+
+<br/>
+
+---
+
+<br/>
+
+## 🏷️ Topics
+
+`claude` `anthropic` `claude-ai` `claude-code` `skills` `ai-skills` `llm` `llm-tools` `prompt-engineering` `ai-prompts` `claude-skills` `anthropic-claude` `generative-ai` `ai-assistant` `ai-tools` `productivity` `developer-tools` `automation` `chatbot` `openai-alternative` `claude-api` `mcp` `model-context-protocol` `ai-workflows` `no-code` `low-code` `code-generation` `document-generation` `data-analysis` `machine-learning`
+
+<br/>
+
+---
+
 <div align="center">
 
 <br/>
@@ -596,9 +634,12 @@ Skills are provided for educational and production use. Some skill implementatio
 <br/>
 
 ![Claude](https://img.shields.io/badge/Claude_AI-CC785C?style=flat-square&logo=anthropic&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-1a1a1a?style=flat-square&logo=anthropic&logoColor=CC785C)
 ![Anthropic](https://img.shields.io/badge/Anthropic-CC785C?style=flat-square&logo=anthropic&logoColor=white)
 ![MIT](https://img.shields.io/badge/MIT-059669?style=flat-square&label=license)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-CC785C?style=flat-square)
+![Skills](https://img.shields.io/badge/183_Skills-7B5EA7?style=flat-square)
+![Categories](https://img.shields.io/badge/12_Categories-2563EB?style=flat-square)
 
 <sub>If this collection helped you, give it a ⭐ — it means the world!</sub>
 
